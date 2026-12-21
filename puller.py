@@ -29,7 +29,7 @@ for _stream in (sys.stdout, sys.stderr):
 
 FIREBASE_KEY = "AIzaSyBCmOk5BeUOcX7y_0araxAqco_hJ8E4H94"
 FIRESTORE = "https://firestore.googleapis.com/v1/projects/operation-motorsport-scoring/databases/(default)/documents"
-TP_EMAIL = "tp@opmo-endurance.app"
+TP_EMAIL = "tp@opmo.invalid"
 IR = "https://members-ng.iracing.com"
 CONFIG_DIR = os.path.join(os.environ.get("APPDATA", "."), "OpMoResultsPuller")
 CONFIG_PATH = os.path.join(CONFIG_DIR, "config.json")
